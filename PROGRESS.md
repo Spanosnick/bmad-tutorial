@@ -15,14 +15,7 @@ Snapshot of where this BMAD-METHOD practice project stands. Updated 2026-07-27.
 | Implementation | Automated tests — 16/16 passing (`node --test`) | `todo-cli/test/` |
 | Implementation | Manual verification — golden path + error cases (unknown id, unknown command, empty text) | see PR #1 test plan |
 | Shipping | Draft PR opened | [PR #1](https://github.com/Spanosnick/bmad-tutorial/pull/1) on branch `worktree-fancy-swimming-bee` |
-
-## In progress
-
-- **`bmad-check-implementation-readiness`** — validates PRD/Architecture/Epics-and-Stories are
-  complete and aligned before Phase 4. Document Discovery step complete (no duplicates, no UX
-  doc — expected for a CLI-only app); halted at the Continue checkpoint awaiting confirmation
-  to proceed to PRD Analysis. Working file:
-  `docs/planning-artifacts/implementation-readiness-report-2026-07-27.md`.
+| 3-solutioning | Implementation Readiness Check — complete: 1 critical, 2 major, 3 minor findings (all in epics/stories structure; PRD, FR coverage, and UX alignment came back clean) | [`docs/planning-artifacts/implementation-readiness-report-2026-07-27.md`](docs/planning-artifacts/implementation-readiness-report-2026-07-27.md) |
 
 ## Not started (intentionally, for now)
 
